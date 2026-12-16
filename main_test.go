@@ -14,7 +14,7 @@ import (
 	"reflect"
 	"testing"
 
-	"github.com/Bush2021/chrome_update/omaha"
+	"github.com/rnarnoy/chrome_update/omaha"
 )
 
 func TestWritesTheCommittedFiles(t *testing.T) {
